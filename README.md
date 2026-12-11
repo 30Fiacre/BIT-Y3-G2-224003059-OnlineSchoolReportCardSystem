@@ -38,3 +38,7 @@ A web-based academic assessment and report card management system built with **H
 
 ## Test Evidence Summary
 - Verified all 12 test cases in `TEST_PLAN.md` across authentication, CSRF rejection, cross-subject blocking, student CRUD, live JSON search, and parent report card calculation.
+
+## Video Demo
+Watch the walkthrough of the **Online School Report Card System**:
+- **Google Drive Demo:** [Watch Video Demo](https://drive.google.com/file/d/1qNXwCgDvS4xKNrFK1WfYXCKz2qhHWB0G/view?usp=sharing)
